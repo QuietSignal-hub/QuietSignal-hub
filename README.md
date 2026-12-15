@@ -1,10 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E2E5C,55:1C3F75,100:5EC8E6&height=210&section=header&text=Jayesh%20Patil&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Data%20%C2%B7%20Business%20%C2%B7%20BI%20%C2%B7%20Supply%20Chain%20Analytics&descSize=18&descAlignY=56&animation=fadeIn" alt="Jayesh Patil" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=5EC8E6&center=true&vCenter=true&width=620&lines=Data%20%26%20Business%20Analyst;BI%20%C2%B7%20SQL%20%C2%B7%20Power%20BI%20%C2%B7%20Tableau;Supply%20Chain%20%26%20Operations%20Analytics;Turning%20messy%20data%20into%20decisions" alt="Typing intro"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E2E5C,55:1C3F75,100:5EC8E6&height=210&section=header&text=Jayesh%20Patil&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Business%20Analyst%20%C2%B7%20BI%20%26%20Reporting%20%C2%B7%20Operations%20Analytics&descSize=18&descAlignY=56&animation=fadeIn" alt="Jayesh Patil" width="100%"/>
 
 <a href="https://jayesh-patil.com"><img src="https://img.shields.io/badge/Portfolio-jayesh--patil.com-1C3F75?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjxwYXRoIGQ9Ik0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D" alt="Portfolio: jayesh-patil.com"/></a>
+
+<img src="https://img.shields.io/badge/Master's-Analytics%2C%20Northeastern-0E2E5C?style=flat-square&labelColor=1C3F75" alt="Master's in Analytics, Northeastern"/>
+<img src="https://img.shields.io/badge/MBA-Operations%20%26%20Supply%20Chain-0E2E5C?style=flat-square&labelColor=1C3F75" alt="MBA, Operations & Supply Chain"/>
+<img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-0E2E5C?style=flat-square&labelColor=1C3F75" alt="Lean Six Sigma Green Belt"/>
+<img src="https://img.shields.io/badge/Google%20Cloud-Data%20Analytics%20(in%20progress)-0E2E5C?style=flat-square&labelColor=1C3F75" alt="Google Cloud Data Analytics Certificate, in progress"/>
 
 </div>
 
@@ -23,17 +26,20 @@ I turn messy operational data into dashboards, forecasts, and decisions. I bring
 
 ### 💼 Experience
 
-> **Analytics Software Engineering Intern** · Dottir Labs  
-> 📍 Somerville, MA &nbsp;|&nbsp; 🗓️ *Jan 2026 – Apr 2026*  
-> <sub>Automated pipeline · KPI dashboard · 40+ datasets</sub>
-
-> **Logistics Analytics Intern** · Indira Institute of Management  
-> 📍 Pune, India &nbsp;|&nbsp; 🗓️ *May 2022 – Jul 2022*  
-> <sub>Freight-flow analysis · Power BI forecasting · route mapping</sub>
-
-> **Marketing Intern** · Sahyadri Hospitals  
-> 📍 Pune, India &nbsp;|&nbsp; 🗓️ *Aug 2019 – Dec 2019*  
-> <sub>Campaign reporting · voice-of-customer analysis</sub>
+<table width="100%">
+<tr>
+<td valign="top"><b>Analytics Software Engineering Intern</b> · Dottir Labs<br><sub>Automated pipeline · self-service KPI dashboard · 40+ datasets</sub></td>
+<td align="right" valign="top" nowrap><sub>📍 Somerville, MA<br>🗓️ Jan 2026 – Apr 2026</sub></td>
+</tr>
+<tr>
+<td valign="top"><b>Logistics Analytics Intern</b> · Indira Institute of Management<br><sub>Freight-flow analysis · Power BI forecasting · route mapping</sub></td>
+<td align="right" valign="top" nowrap><sub>📍 Pune, India<br>🗓️ May 2022 – Jul 2022</sub></td>
+</tr>
+<tr>
+<td valign="top"><b>Marketing Intern</b> · Sahyadri Hospitals<br><sub>Campaign reporting · voice-of-customer analysis</sub></td>
+<td align="right" valign="top" nowrap><sub>📍 Pune, India<br>🗓️ Aug 2019 – Dec 2019</sub></td>
+</tr>
+</table>
 
 ---
 

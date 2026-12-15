@@ -95,6 +95,28 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 <sub>Click a project to expand it.</sub>
 
 <details>
+<summary><b>💊 Field Force Incentive Compensation Engine</b> &nbsp;·&nbsp; <code>SQL · Python · Excel</code> &nbsp;·&nbsp; <i>In progress</i></summary>
+<br>
+
+**Problem:** A quarterly pharma sales incentive cycle is usually run by hand in Excel, where every step is a place for a silent payout error.  
+**Approach:** Rebuilt the cycle as one reproducible run: payout rules written once in SQL (DuckDB views), 16 quality-control checks in two gates, a dollar-priced QC waterfall, and three-way reconciliation against a pandas shadow calculation and an Excel formula workbook.  
+**Result:** **$41.6K** of overpayments prevented and **$22.3K** of underpayments corrected before release; all **121 / 121** reps reconciled to the cent. All data is synthetic.  
+
+[View repository →](https://github.com/QuietSignal-hub/Sales-incentive-payout-automation)
+</details>
+
+<details>
+<summary><b>🛠️ Service Operations Diagnostic & Transformation</b> &nbsp;·&nbsp; <code>Process Improvement · Excel</code> &nbsp;·&nbsp; <i>In progress</i></summary>
+<br>
+
+**Problem:** A shared-services support desk met SLA on only **63.4%** of 24,918 incidents (fictional client, real anonymized ServiceNow log).  
+**Approach:** Consulting-style diagnostic: baseline KPIs, breach Pareto, five tested hypotheses, SIPOC, current- and future-state swim lanes, RACI, and an Excel business case with low/base/high scenarios.  
+**Result:** **44%** of breaches follow a hand-off, and SLA falls from 78% to 19% after four or more reassignments. Five process changes, piloted over 90 days; base case of ~$469K net a year with a 5.7-month payback.  
+
+[View repository →](https://github.com/QuietSignal-hub/service-ops-diagnostic)
+</details>
+
+<details>
 <summary><b>🏥 Pharmacy Claims Data Warehouse</b> &nbsp;·&nbsp; <code>SQL · Data Modeling</code></summary>
 <br>
 
@@ -187,6 +209,7 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 - [ ] 🧠 Build an AI agent for data analysis (text-to-SQL)
 - [ ] 📊 Power BI DAX → PL-300 certification
 - [ ] 🧪 A/B testing & experimentation
+- [ ] ☁️ Google Cloud Data Analytics Certificate (in progress)
 - [ ] 🏆 Kaggle competitions: first submission
 
 ---

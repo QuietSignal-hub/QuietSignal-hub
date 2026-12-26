@@ -69,6 +69,7 @@ MIT World Peace University<br>
 
 ### 🤝 Hackathons & Community
 
+- 🎓 **MIT IAP 2027: Governing AI’s Energy and Climate Impacts**: Accepted to the in-person course · *Jan 2027*
 - 🏥 **MIT Hacking Medicine GrandHack 2026**: Participant, Portable Health track · *Mar 2026*
 - ☁️ **GDG Cloud Boston**: Community member · DevFest Boston attendee (2024–2026) · *2024 – Present*
 - 🤖 **AI Agent Workshops**: Agentverse (Google Cloud Labs) · Build with AI Boston · *2024 – 2026*
@@ -85,7 +86,7 @@ SELECT * FROM analysts WHERE name = 'Jayesh Patil'\G
 target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
   core_stack: SQL, Power BI, Tableau, Python, R, Excel
    strengths: Requirements gathering, KPI reporting, Forecasting, Process improvement
-     domains: Logistics, Healthcare, Operations, Public safety data
+     domains: Logistics, Healthcare, Pharma, Banking, Retail, Operations
    portfolio: https://jayesh-patil.com
 ```
 
@@ -95,18 +96,51 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 <sub>Click a project to expand it.</sub>
 
 <details>
-<summary><b>💊 Field Force Incentive Compensation Engine</b> &nbsp;·&nbsp; <code>SQL · Python · Excel</code> &nbsp;·&nbsp; <i>In progress</i></summary>
+<summary><b>🏦 Loan Origination Process Improvement</b> &nbsp;·&nbsp; <code>Business Analysis · Process Mining</code></summary>
 <br>
 
-**Problem:** A quarterly pharma sales incentive cycle is usually run by hand in Excel, where every step is a place for a silent payout error.  
-**Approach:** Rebuilt the cycle as one reproducible run: payout rules written once in SQL (DuckDB views), 16 quality-control checks in two gates, a dollar-priced QC waterfall, and three-way reconciliation against a pandas shadow calculation and an Excel formula workbook.  
-**Result:** **$41.6K** of overpayments prevented and **$22.3K** of underpayments corrected before release; all **121 / 121** reps reconciled to the cent. All data is synthetic.  
+**Problem:** A lender (fictional client) loses applicants: only 54.85% of closed applications become loans, and 33.21% are cancelled. Real event log of 31,509 loan applications.  
+**Approach:** Full BA engagement: charter, stakeholders and RACI, SIPOC, process mining of 1.2 million events (pm4py), six tested hypotheses, root cause and gap analysis, to-be BPMN with three costed options, a BRD, a Jira backlog, an RTM and a UAT plan.  
+**Result:** **7,934** applications were silently auto-cancelled 30 days after the offer, and the follow-up call made no measurable difference. 30 functional and 15 non-functional requirements → 44 user stories → 36 UAT test cases, **100% traced**. Base-case value of **€716,838 a year**.  
 
-[View repository →](https://github.com/QuietSignal-hub/Sales-incentive-payout-automation)
+[View repository →](https://github.com/QuietSignal-hub/BA-loan-origination)
 </details>
 
 <details>
-<summary><b>🛠️ Service Operations Diagnostic & Transformation</b> &nbsp;·&nbsp; <code>Process Improvement · Excel</code> &nbsp;·&nbsp; <i>In progress</i></summary>
+<summary><b>📑 ClauseFlow Review: AI Contract Review</b> &nbsp;·&nbsp; <code>Functional Consulting · CLM · AI</code></summary>
+<br>
+
+**Problem:** A legal team (fictional manufacturer) reviews every supplier contract by hand against standards that live in one person's head.  
+**Approach:** Simulated contract lifecycle management (CLM) implementation: discovery (personas, SIPOC, RACI), as-is and to-be swim lanes, a BRD with traceability, and a clause playbook, plus a Python/FastAPI and React app where Claude flags ten high-risk clause types, every quote is checked against the document, and a person accepts, overrides or escalates each flag with an audit log.  
+**Result:** Risky contracts are routed straight to senior counsel with evidence for every flag. Go-live pack with UAT scripts, a training guide and a RAID log; **206** automated tests. Built and tested locally; cloud services not yet run live.  
+
+[View repository →](https://github.com/QuietSignal-hub/clauseflow-review)
+</details>
+
+<details>
+<summary><b>📦 Retail Demand Forecasting & Inventory Optimization</b> &nbsp;·&nbsp; <code>Python · Forecasting · Optimization</code></summary>
+<br>
+
+**Problem:** A retailer (fictional) holds too much inventory yet misses its 97% fill target. Real Walmart M5 demand data.  
+**Approach:** Segment-specific forecasting (LightGBM, exponential smoothing), safety stock sized from forecast error, a day-by-day replay of every policy, PuLP optimization across 9,103 item-DCs, and a DC capacity check for S&OP. Every result is scored on a year the models never saw.  
+**Result:** Forecast error down from **25.1% to 21.8%**; fill rate up from **95.3% to 98.8%** on about the same inventory, or **$0.52M (43%)** released at today's fill rate.  
+
+[View repository →](https://github.com/QuietSignal-hub/Retail-forecast-inventory)
+</details>
+
+<details>
+<summary><b>💊 Pharma Sales Incentive Compensation Analytics</b> &nbsp;·&nbsp; <code>Power BI · DAX · Python</code></summary>
+<br>
+
+**Problem:** Before redesigning the 2025 incentive plan, a pharma sales leader (fictional company) asked whether pay tracked performance and whether quotas were fair.  
+**Approach:** Built on 1.35M rows of real CMS Medicare Part D data with a synthetic sales force: a Python payout engine and a Power BI semantic model with **119 DAX measures** and row-level security, plus scenario analysis of thresholds, accelerators and weights.  
+**Result:** The 2024 plan paid every rep, and top-quartile reps earned only 1.41× the bottom quartile. Eight mis-set quotas moved **$91K** of pay to the wrong people. The redesign lifts pay differentiation to **2.07×** at 102.8% of budget.  
+
+[View repository →](https://github.com/QuietSignal-hub/pharma-ic-powerbi)
+</details>
+
+<details>
+<summary><b>🛠️ Service Operations Diagnostic & Transformation</b> &nbsp;·&nbsp; <code>Process Improvement · Excel</code></summary>
 <br>
 
 **Problem:** A shared-services support desk met SLA on only **63.4%** of 24,918 incidents (fictional client, real anonymized ServiceNow log).  
@@ -114,17 +148,6 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 **Result:** **44%** of breaches follow a hand-off, and SLA falls from 78% to 19% after four or more reassignments. Five process changes, piloted over 90 days; base case of ~$469K net a year with a 5.7-month payback.  
 
 [View repository →](https://github.com/QuietSignal-hub/service-ops-diagnostic)
-</details>
-
-<details>
-<summary><b>🏥 Pharmacy Claims Data Warehouse</b> &nbsp;·&nbsp; <code>SQL · Data Modeling</code></summary>
-<br>
-
-**Problem:** Raw pharmacy claims data wasn't usable for reporting.  
-**Approach:** Normalized the data to 3NF and designed a MySQL star-schema warehouse (1 fact table + 4 dimension tables) with primary/foreign keys, then built SQL reporting on drug utilization, cost by age segment, and latest fill per member using CTEs and window functions.  
-**Result:** A reporting-ready dimensional model with referential integrity. Found and fixed empty fill records that were inflating utilization counts.  
-
-[View repository →](https://github.com/QuietSignal-hub/pharmacy-claims-data-warehouse)
 </details>
 
 <details>
@@ -138,52 +161,19 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 [View repository →](https://github.com/QuietSignal-hub/crm-rfm-segmentation)
 </details>
 
-<details>
-<summary><b>🚦 Traffic Crash Injury Prediction & Archetypes</b> &nbsp;·&nbsp; <code>Python · ML</code></summary>
-<br>
-
-**Problem:** Predict crash injury severity and find recurring high-risk crash patterns.  
-**Approach:** Team project. My part: IQR outlier cleaning (195,092 → 182,237 rows), EDA, an SVM classifier, and K-means crash archetypes. Caught a capitalization bug that had split 5 severity levels into 10 classes.  
-**Result:** Crash archetypes by time, location, and conditions, plus targeted road safety recommendations.  
-
-[View repository →](https://github.com/QuietSignal-hub/Traffic-Crash-Analysis-ML)
-</details>
-
-<details>
-<summary><b>⚡ Energy Consumption Forecasting</b> &nbsp;·&nbsp; <code>R · Time Series</code></summary>
-<br>
-
-**Problem:** Understand what drives building energy use and how it shifts by season.  
-**Approach:** GLM regression and ARIMA time-series forecasting, with correlation and seasonal trend analysis.  
-**Result:** Key consumption drivers and seasonal impacts identified.  
-
-[View repository →](https://github.com/QuietSignal-hub/Energy-Consumption-Analysis)
-</details>
-
-<details>
-<summary><b>🌍 Global Energy Trends & Nuclear Analysis</b> &nbsp;·&nbsp; <code>Tableau · Visualization</code></summary>
-<br>
-
-**Problem:** Track how global energy production and fuel dependency are shifting.  
-**Approach:** Tableau dashboards on production trends, with a focus on nuclear energy's role in sustainability and safety.  
-**Result:** A visual view of energy diversification and shifts in fuel dependency.  
-
-[View repository →](https://github.com/QuietSignal-hub/Global-Energy-Trends-and-Nuclear-Analysis)
-</details>
-
 ---
 
 ### 🛠️ Tech Stack
 
-**Analytics & BI** &nbsp; <img src="https://img.shields.io/badge/SQL-0E2E5C?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI"/> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/> <img src="https://img.shields.io/badge/Advanced%20Excel-217346?style=flat-square" alt="Advanced Excel"/> <img src="https://img.shields.io/badge/Power%20Query-1C3F75?style=flat-square" alt="Power Query"/> <img src="https://img.shields.io/badge/PivotTables-1C3F75?style=flat-square" alt="PivotTables"/> <img src="https://img.shields.io/badge/KPI%20Dashboards-1C3F75?style=flat-square" alt="KPI Dashboards"/>
+**Analytics & BI** &nbsp; <img src="https://img.shields.io/badge/SQL-0E2E5C?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI"/> <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square" alt="DAX"/> <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/> <img src="https://img.shields.io/badge/Advanced%20Excel-217346?style=flat-square" alt="Advanced Excel"/> <img src="https://img.shields.io/badge/Power%20Query-1C3F75?style=flat-square" alt="Power Query"/> <img src="https://img.shields.io/badge/PivotTables-1C3F75?style=flat-square" alt="PivotTables"/> <img src="https://img.shields.io/badge/KPI%20Dashboards-1C3F75?style=flat-square" alt="KPI Dashboards"/>
 
 **Programming & Visualization** &nbsp; <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/> <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Matplotlib-1C3F75?style=flat-square" alt="Matplotlib"/> <img src="https://img.shields.io/badge/Seaborn-1C3F75?style=flat-square" alt="Seaborn"/>
 
-**Machine Learning & Statistics** &nbsp; <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-1C3F75?style=flat-square" alt="XGBoost"/> <img src="https://img.shields.io/badge/Random%20Forest-1C3F75?style=flat-square" alt="Random Forest"/> <img src="https://img.shields.io/badge/Logistic%20Regression-1C3F75?style=flat-square" alt="Logistic Regression"/> <img src="https://img.shields.io/badge/SVM-1C3F75?style=flat-square" alt="SVM"/> <img src="https://img.shields.io/badge/K--means%20%C2%B7%20PCA-1C3F75?style=flat-square" alt="K-means · PCA"/> <img src="https://img.shields.io/badge/SMOTE-1C3F75?style=flat-square" alt="SMOTE"/> <img src="https://img.shields.io/badge/ARIMA%20%C2%B7%20GLM-1C3F75?style=flat-square" alt="ARIMA · GLM"/> <img src="https://img.shields.io/badge/Time%20Series%20Forecasting-1C3F75?style=flat-square" alt="Time Series Forecasting"/> <img src="https://img.shields.io/badge/RFM%20Segmentation-1C3F75?style=flat-square" alt="RFM Segmentation"/>
+**Machine Learning & Statistics** &nbsp; <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/XGBoost-1C3F75?style=flat-square" alt="XGBoost"/> <img src="https://img.shields.io/badge/Random%20Forest-1C3F75?style=flat-square" alt="Random Forest"/> <img src="https://img.shields.io/badge/LightGBM-1C3F75?style=flat-square" alt="LightGBM"/> <img src="https://img.shields.io/badge/PuLP%20Optimization-1C3F75?style=flat-square" alt="PuLP Optimization"/> <img src="https://img.shields.io/badge/Logistic%20Regression-1C3F75?style=flat-square" alt="Logistic Regression"/> <img src="https://img.shields.io/badge/SVM-1C3F75?style=flat-square" alt="SVM"/> <img src="https://img.shields.io/badge/K--means%20%C2%B7%20PCA-1C3F75?style=flat-square" alt="K-means · PCA"/> <img src="https://img.shields.io/badge/SMOTE-1C3F75?style=flat-square" alt="SMOTE"/> <img src="https://img.shields.io/badge/ARIMA%20%C2%B7%20GLM-1C3F75?style=flat-square" alt="ARIMA · GLM"/> <img src="https://img.shields.io/badge/Time%20Series%20Forecasting-1C3F75?style=flat-square" alt="Time Series Forecasting"/> <img src="https://img.shields.io/badge/RFM%20Segmentation-1C3F75?style=flat-square" alt="RFM Segmentation"/>
 
-**Data Engineering** &nbsp; <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Star%20Schema-2A7FA8?style=flat-square" alt="Star Schema"/> <img src="https://img.shields.io/badge/Data%20Warehousing-2A7FA8?style=flat-square" alt="Data Warehousing"/> <img src="https://img.shields.io/badge/ETL%20Pipelines-2A7FA8?style=flat-square" alt="ETL Pipelines"/> <img src="https://img.shields.io/badge/Data%20Validation-2A7FA8?style=flat-square" alt="Data Validation"/>
+**Data Engineering** &nbsp; <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/DuckDB-2A7FA8?style=flat-square" alt="DuckDB"/> <img src="https://img.shields.io/badge/Star%20Schema-2A7FA8?style=flat-square" alt="Star Schema"/> <img src="https://img.shields.io/badge/Data%20Warehousing-2A7FA8?style=flat-square" alt="Data Warehousing"/> <img src="https://img.shields.io/badge/ETL%20Pipelines-2A7FA8?style=flat-square" alt="ETL Pipelines"/> <img src="https://img.shields.io/badge/Data%20Validation-2A7FA8?style=flat-square" alt="Data Validation"/>
 
-**Business Analysis** &nbsp; <img src="https://img.shields.io/badge/Requirements%20Gathering-2A7FA8?style=flat-square" alt="Requirements Gathering"/> <img src="https://img.shields.io/badge/Process%20Mapping-2A7FA8?style=flat-square" alt="Process Mapping"/> <img src="https://img.shields.io/badge/Gap%20Analysis-2A7FA8?style=flat-square" alt="Gap Analysis"/> <img src="https://img.shields.io/badge/KPI%20Definition-2A7FA8?style=flat-square" alt="KPI Definition"/> <img src="https://img.shields.io/badge/UAT-2A7FA8?style=flat-square" alt="UAT"/> <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-2A7FA8?style=flat-square" alt="Agile / Scrum"/>
+**Business Analysis** &nbsp; <img src="https://img.shields.io/badge/Requirements%20Gathering-2A7FA8?style=flat-square" alt="Requirements Gathering"/> <img src="https://img.shields.io/badge/Process%20Mapping-2A7FA8?style=flat-square" alt="Process Mapping"/> <img src="https://img.shields.io/badge/BPMN-2A7FA8?style=flat-square" alt="BPMN"/> <img src="https://img.shields.io/badge/Process%20Mining-2A7FA8?style=flat-square" alt="Process Mining"/> <img src="https://img.shields.io/badge/BRD%20%26%20User%20Stories-2A7FA8?style=flat-square" alt="BRD & User Stories"/> <img src="https://img.shields.io/badge/Jira-2A7FA8?style=flat-square&logo=jira&logoColor=white" alt="Jira"/> <img src="https://img.shields.io/badge/Gap%20Analysis-2A7FA8?style=flat-square" alt="Gap Analysis"/> <img src="https://img.shields.io/badge/KPI%20Definition-2A7FA8?style=flat-square" alt="KPI Definition"/> <img src="https://img.shields.io/badge/UAT-2A7FA8?style=flat-square" alt="UAT"/> <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-2A7FA8?style=flat-square" alt="Agile / Scrum"/>
 
 **Operations & Supply Chain** &nbsp; <img src="https://img.shields.io/badge/Demand%20Planning-0E2E5C?style=flat-square" alt="Demand Planning"/> <img src="https://img.shields.io/badge/Forecasting-0E2E5C?style=flat-square" alt="Forecasting"/> <img src="https://img.shields.io/badge/Process%20Optimization-0E2E5C?style=flat-square" alt="Process Optimization"/> <img src="https://img.shields.io/badge/Cost%20%26%20Variance%20Analysis-0E2E5C?style=flat-square" alt="Cost & Variance Analysis"/> <img src="https://img.shields.io/badge/Lean%20Six%20Sigma%20Green%20Belt-0E2E5C?style=flat-square" alt="Lean Six Sigma Green Belt"/>
 
@@ -204,13 +194,17 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 </tr>
 </table>
 
-#### 🌱 Learning Roadmap
+#### 🌱 Always Learning
 
-- [ ] 🧠 Build an AI agent for data analysis (text-to-SQL)
-- [ ] 📊 Power BI DAX → PL-300 certification
-- [ ] 🧪 A/B testing & experimentation
-- [ ] ☁️ Google Cloud Data Analytics Certificate (in progress)
-- [ ] 🏆 Kaggle competitions: first submission
+- [x] 📊 Power BI DAX: 119 measures in a full semantic model
+- [x] 🤖 Building end-to-end projects with Claude Code
+- [ ] ☁️ Google Cloud Data Analytics Certificate
+- [ ] 📈 Microsoft PL-300 (Power BI Data Analyst)
+- [ ] 🎓 AI governance at MIT IAP, January 2027
+- [ ] 🧠 LLM apps and AI agents
+- [ ] 🌐 Cloud fundamentals on GCP, AWS, and Azure
+- [ ] 🧪 A/B testing and experiment design
+- [ ] 💼 Consulting skills: structuring problems and executive storytelling
 
 ---
 

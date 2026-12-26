@@ -196,13 +196,20 @@ target_roles: Data Analyst, Business Analyst, BI Analyst, Supply Chain Analyst
 
 #### 🌱 Always Learning
 
+**Recently picked up**
 - [x] 📊 Power BI DAX: 119 measures in a full semantic model
 - [x] 🤖 Building end-to-end projects with Claude Code
+
+**Certifications**
 - [ ] ☁️ Google Cloud Data Analytics Certificate
 - [ ] 📈 Microsoft PL-300 (Power BI Data Analyst)
+
+**AI & cloud**
 - [ ] 🎓 AI governance at MIT IAP, January 2027
 - [ ] 🧠 LLM apps and AI agents
 - [ ] 🌐 Cloud fundamentals on GCP, AWS, and Azure
+
+**Business**
 - [ ] 🧪 A/B testing and experiment design
 - [ ] 💼 Consulting skills: structuring problems and executive storytelling
 
